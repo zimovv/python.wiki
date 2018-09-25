@@ -1,9 +1,7 @@
 1. 输出
-
 print() - python3
 
 1)同行打印
-
 for i in range(0, 5):
     print('*', end=' ') #python3
     #print '*',         #python2
